@@ -44,11 +44,7 @@ Order is a clone of Discord - a free chat app used by people to make and join se
 * members will be able to friend other members
 * members will be able to block other members
 
-## 6) Seed and Sparkle [2 Days]
-* Seed data throughout Order
-* Ensure proper styling and attempt to tackle any of my Bonus Functionality (see below)
-
-## 7) Production README [0.5 Days]
+## 6) Production README [0.5 Days]
 
 
 ## Bonus Functionality
