@@ -15,7 +15,7 @@ Order is a clone of Discord - a free chat app used by people to make and join se
 * Page will have a demo user to log in with
 * When logged in users will be able to update their username/password/email
 
-## 2) Servers [3 days]
+## 3) Servers [3 days]
 * users will be able to create servers
 * users will be able to invite others to join their servers
 * the creator/admin of the server will be able to delete the server
@@ -23,14 +23,14 @@ Order is a clone of Discord - a free chat app used by people to make and join se
 * the creator/admin will be able to assign roles to server members
 * the creator/admin will be able to assign nicknames to server members (members can give themselves nicknames in the server)
 
-## 3) Channels within servers [2 Days]
+## 4) Channels within servers [2 Days]
 * Server creators/admins will be able to make chat channels within a server
 * Server creators/admins will be able to delete chat channels within a server
 * Servers creators/admins can limit who sees what channels based off of membership/roles
 * Server state will be saved between sessions
 
 
-## 4) Live Chat [2 Days]
+## 5) Live Chat [2 Days]
 * members will be able to send messages in server channels
 * server channels will update live when new messages are added
 * messages will be either text, emoji, or image
@@ -39,13 +39,13 @@ Order is a clone of Discord - a free chat app used by people to make and join se
 * messages will have the time sent included
 * messages will be editable by the member who created it and the edit history can be made visible
 
-## 5) Direct Messaging via private servers/user interactions [2 days]
+## 6) Direct Messaging via private servers/user interactions [2 days]
 * members will be able to directly message other members
 * members will be able to friend other members
 * members will be able to block other members
 
 
-## 6) Production README [0.5 Days]
+## 7) Production README [0.5 Days]
 
 
 ## Bonus Functionality
