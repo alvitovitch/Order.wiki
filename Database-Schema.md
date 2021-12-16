@@ -29,17 +29,27 @@
 * index on `creator_id`
 * `creator_id` references `users`
 
-## `channels`
+## `categories`
 | **column name** | **data type** | **details** |
 | :--- | --- | :--- |
 | `id` | integer | not null, primary key |
 | `server_id` | integer | not null, foreign key, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* index on `server_id`
+* `server_id` references `servers`
+
+## `channels`
+| **column name** | **data type** | **details** |
+| :--- | --- | :--- |
+| `id` | integer | not null, primary key |
+| `category_id` | integer | not null, foreign key, indexed |
 | `name` | string | not null, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* index on `server_id`
-* `server_id` references `servers`
+* index on `category_id`
+* `category_id` references `categories`
 
 
 ## `memberships`
