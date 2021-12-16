@@ -2,7 +2,7 @@
 
 ## ```users```
 |**column name**|**data type**|**details**|
-|:---|:---|:---|
+|:---|---|:---|
 |```id```|integer|not null, primary key|
 |```email```|string|not null, indexed, unique|
 |```username```|string|not null, indexed, unique, length: {minimum: 2, maximum: 32}|
@@ -16,4 +16,7 @@
 
 ## ```servers```
 |**column name**|**data type**|**details**|
-|:---|:---|:---|
+|:---|---|:---|
+|```id```|integer|not null, primary key|
+|```server_name```|string|not null|
+|```creator_id```|integer|not null, indexed, foreign key|
