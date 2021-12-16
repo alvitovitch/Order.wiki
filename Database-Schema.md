@@ -109,6 +109,8 @@
 | `id` | integer | not null, indexed |
 | `message_id` | integer | not null, indexed, foreign key |
 | `reactor_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * index on `message_id`
 * index on `reactor_id`
@@ -116,3 +118,8 @@
 * `reactor_id` references `users`
 
 ## `friendships`
+| **column name** | **data type** | **details** |
+| :--- | --- | :--- |
+| `id` | integer | not null, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
