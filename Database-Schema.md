@@ -121,5 +121,12 @@
 | **column name** | **data type** | **details** |
 | :--- | --- | :--- |
 | `id` | integer | not null, indexed |
+| `user_id` | integer | not null, indexed, foreign key |
+| `friend_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+* index on `user_id`
+* index on `friend_id`
+* `user_id` references `users`
+* `friend_id` references `users`
