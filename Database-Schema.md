@@ -17,6 +17,8 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
+
+
 ## `servers`
 | **column name** | **data type** | **details** |
 | :--- | --- | :--- |
@@ -102,4 +104,15 @@
 * `author_id` references `users`
 
 ## `reactions`
+| **column name** | **data type** | **details** |
+| :--- | --- | :--- |
+| `id` | integer | not null, indexed |
+| `message_id` | integer | not null, indexed, foreign key |
+| `reactor_id` | integer | not null, indexed, foreign key |
+
+* index on `message_id`
+* index on `reactor_id`
+* `message_id` references `messages`
+* `reactor_id` references `users`
+
 ## `friendships`
