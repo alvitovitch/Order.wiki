@@ -20,3 +20,7 @@
 |```id```|integer|not null, primary key|
 |```server_name```|string|not null|
 |```creator_id```|integer|not null, indexed, foreign key|
+|```created_at```|datetime|not null|
+|```updated_at```|datetime|not null|
+* index on ```creator_id```
+* ```creator_id``` references ```users```
