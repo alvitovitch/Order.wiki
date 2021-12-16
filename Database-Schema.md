@@ -84,6 +84,12 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* 
+* index on `server_id`
+* index on `channel_id`
+* index on `author_id`
+* `server_id` references `servers`
+* `channel_id` references `channels`
+* `author_id` references `users`
+
 ## `reactions`
 ## `friendships`
