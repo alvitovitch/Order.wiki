@@ -5,7 +5,9 @@
 |:---|---|:---|
 |```id```|integer|not null, primary key|
 |```email```|string|not null, indexed, unique|
+|```phone_number```|string|indexed, unique, limit 11|
 |```username```|string|not null, indexed, unique, length: {minimum: 2, maximum: 32}|
+|```tag```|string|not null, limit: 5
 |```password_digest```|string| not null, |
 |```session_token```|string|not null, indexed, unique|
 |```created_at```|datetime|not null|
