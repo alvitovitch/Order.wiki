@@ -28,20 +28,29 @@
 * `creator_id` references `users`
 
 ## `channels`
-id
-server_id
-channel_name
-created_at
-updated_at
+|**column name**|**data type**|**details**|
+|:---|---|:---|
+|`id`|integer|not null, primary key|
+|`server_id`|integer|not null, foreign key, indexed
+|`name`|string|not null, unique
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+* index on `server_id`
+* `server_id` references `servers`
 
 
 ## `memberships`
-id
-server_id
-user_id
-role_id
-created_at
-updated_at
+|**column name**| **data type** | **details** |
+|:---|---|:---|
+| `id` | integer | not null, primary key |
+| `server_id` | integer | not null, foreign key, indexed |
+| `user_id` | integer | not null, foreign key, indexed |
+| `role_id` | integer | not null, foreign key, indexed |
+| `created_at`| datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `server_id` references `servers`
+* `user_id` references `users`
 
 ## `roles`
 id
