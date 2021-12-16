@@ -13,6 +13,9 @@ Order is a clone of Discord - a free chat app used by people to make and join se
   * option to register
   * option to reset password
 * Page will have a demo user to log in with
+* If invalid information is provided during the Sign In/Sign Up phase appropriate error messages will pop up
+  * "This field is required" || "Login or password is invalid"
+* If the user logs out at anytime they are redirected to the login page
 * When logged in users will be able to update their username/password/email
 
 ## 3) Servers [3 days]
@@ -49,7 +52,15 @@ Order is a clone of Discord - a free chat app used by people to make and join se
 
 
 ## Bonus Functionality
-* light and dark themes
-* emojis/gifs in chat
-* option to log in with QR code
-* Voice chat
+* Alter User Settings
+  * Users will be able to alter the page's appearance via settings page
+    * Settings page will be comprised of many tabs 
+    * User will be able to select text size, text-spacing, and light/dark themes
+* Sending Media in Chat
+  * Users will be able to send media in their messages
+    * Users will be able to send emojis or upload gifs in chat
+* Alternative Login 
+  * Users who are logged in on their phone have the option to sign in via scanning a qr code
+* Voice channels in servers
+  * Users will be able to join voice channels inside a server
+  * Users should be able to talk to one another with little to no delay
