@@ -15,7 +15,7 @@ Order is a clone of Discord - a free chat app used by people to make and join se
 * Page will have a demo user to log in with
 * If invalid information is provided during the Sign In/Sign Up phase appropriate error messages will pop up
   * "This field is required" || "Login or password is invalid"
-* If the user logs out at anytime they are redirected to the login page
+* If the user logs out at anytime or their session becomes invalid they are redirected to the login page
 * When logged in users will be able to update their username/password/email
 
 ## 3) Servers [3 days]
