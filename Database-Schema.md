@@ -1,50 +1,50 @@
 # Postgres Database Schema
 
 ## `users`
-|**column name**|**data type**|**details**|
-|:---|---|:---|
-|`id`|integer|not null, primary key|
-|`email`|string|not null, indexed, unique|
-|`phone_number`|string|indexed, unique, limit 11|
-|`username`|string|not null, indexed, unique, length: {minimum: 2, maximum: 32}|
-|`tag`|string|not null, limit: 5
-|`password_digest`|string| not null, |
-|`session_token`|string|not null, indexed, unique|
-|`created_at`|datetime|not null|
-|`updated_at`|datetime|not null|
+| **column name** | **data type** | **details** |
+| :--- | --- | :--- |
+| `id` | integer | not null, primary key |
+| `email` | string | not null, indexed, unique |
+| `phone_number` | string | indexed, unique, limit 11 |
+| `username` | string | not null, indexed, unique, length: {minimum: 2, maximum: 32} |
+| `tag` | string | not null, limit: 5|
+| `password_digest` | string | not null |
+| `session_token` | string | not null, indexed, unique |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * index on `email, unique: true`
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
 ## `servers`
-|**column name**|**data type**|**details**|
-|:---|---|:---|
-|`id`|integer|not null, primary key|
-|`server_name`|string|not null|
-|`creator_id`|integer|not null, indexed, foreign key|
-|`created_at`|datetime|not null|
-|`updated_at`|datetime|not null|
+| **column name** | **data type** | **details** |
+| :--- | --- | :--- |
+| `id` | integer | not null, primary key |
+| `server_name` | string | not null |
+| `creator_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * index on `creator_id`
 * `creator_id` references `users`
 
 ## `channels`
-|**column name**|**data type**|**details**|
-|:---|---|:---|
-|`id`|integer|not null, primary key|
-|`server_id`|integer|not null, foreign key, indexed
-|`name`|string|not null, unique
-|`created_at`|datetime|not null|
-|`updated_at`|datetime|not null|
+| **column name** | **data type** | **details** |
+| :--- | --- | :--- |
+| `id` | integer | not null, primary key |
+| `server_id` | integer | not null, foreign key, indexed |
+| `name` | string | not null, unique |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * index on `server_id`
 * `server_id` references `servers`
 
 
 ## `memberships`
-|**column name**| **data type** | **details** |
-|:---|---|:---|
+| **column name** | **data type** | **details** |
+| :--- | --- | :--- |
 | `id` | integer | not null, primary key |
 | `server_id` | integer | not null, foreign key, indexed |
 | `user_id` | integer | not null, foreign key, indexed |
@@ -73,5 +73,17 @@
 * `server_id` references `servers`
 
 ## `messages`
+| **column name** | **data type** | **details** |
+| :--- | --- | :--- |
+| `server_id` | integer | not null, indexed, foreign key |
+| `channel_id` | integer | not null, indexed, foreign key |
+| `author_id` | integer | not null, indexed, foreign key |
+| `body` | text | not null |
+| `replying_to` | boolean | not null |
+| `parent_id` | integer | foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* 
 ## `reactions`
 ## `friendships`
