@@ -26,3 +26,30 @@
 |```updated_at```|datetime|not null|
 * index on ```creator_id```
 * ```creator_id``` references ```users```
+
+## ```channels```
+id
+server_id
+channel_name
+created_at
+updated_at
+
+
+## ```memberships```
+id
+server_id
+user_id
+role_id
+created_at
+updated_at
+
+## ```roles```
+id
+server_id
+name
+created_at
+updated_at
+
+## ```messages```
+## ```reactions```
+## ```friendships```
