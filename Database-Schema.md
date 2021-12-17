@@ -92,8 +92,8 @@
 | `channel_id` | integer | not null, indexed, foreign key |
 | `author_id` | integer | not null, indexed, foreign key |
 | `body` | text | not null |
-| `replying_to` | boolean | not null |
-| `parent_id` | integer | foreign key |
+| `reply` | boolean | not null |
+| `replied_id` | integer | foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
