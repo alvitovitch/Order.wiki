@@ -40,3 +40,14 @@
 * `GET /api/messages/:message_id` - returns the message and all reactions on the message
 * `PATCH /api/messages/:message_id`` - edit the message if the current user is the message creator
 * `DELETE /api/messages/:message_id`` - delete the message if the current user is the message creator
+
+## `reactions`
+
+
+## `roles`
+
+## `friendships`
+
+* `POST /api/friendships/:friendship_id` - creates a new friendship between two uses
+* `DELETE /api/friendships/friendship_id` - delete the friendship the current user is in the relationship
+
