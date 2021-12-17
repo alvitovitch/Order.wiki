@@ -24,6 +24,7 @@
 | :--- | --- | :--- |
 | `id` | integer | not null, primary key |
 | `server_name` | string | not null |
+| `type` | integer | not null, indexed |
 | `creator_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
