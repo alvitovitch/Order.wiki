@@ -87,7 +87,6 @@
 ## `messages`
 | **column name** | **data type** | **details** |
 | :--- | --- | :--- |
-| `server_id` | integer | not null, indexed, foreign key |
 | `channel_id` | integer | not null, indexed, foreign key |
 | `author_id` | integer | not null, indexed, foreign key |
 | `body` | text | not null |
