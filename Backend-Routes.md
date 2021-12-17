@@ -47,6 +47,21 @@
 
 ## `roles`
 
+* `POST /api/roles/:role_id` - creates a new role for a relevant server
+* `GET /api/roles/:role_id` - get the details on a specific role if the current user belongs to the server
+* `PATCH /api/roles/:role_id` - edit the role if the current user is a server admin
+* `DELETE /api/roles/:role_id` - delete the role if the current user is a server admin
+
+
+## `memberships`
+
+* `POST /api/membership/:membership_id` - creates a new membership for a relevant server and user
+* `GET /api/membership/:membership_id` - get the details on a specific membership if the current user belongs to the server and is either an admin or the member in question
+* `PATCH /api/membership/:membership_id` - edit the membership if the current user is a server admin
+* `DELETE /api/membership/:membership_id` - delete the membership if the current user is a server admin or is the member in question
+
+
+
 ## `friendships`
 
 * `POST /api/friendships/:friendship_id` - creates a new friendship between two uses
