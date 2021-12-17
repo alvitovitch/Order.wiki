@@ -42,7 +42,8 @@
 * `DELETE /api/messages/:message_id` - delete the message if the current user is the message creator
 
 ## `reactions`
-
+* `POST /api/reactions/:reaction_id` - creates a new reaction on a message
+* `DELETE /api/reactions/:reaction_id` - delete the reaction on a message if the current user id = `reactor_id`
 
 ## `roles`
 
