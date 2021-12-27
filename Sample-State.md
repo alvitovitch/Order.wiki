@@ -1,7 +1,6 @@
 ```
 {
     entities: {
-
         users: {
             1: {
                 id: 1,
@@ -24,8 +23,7 @@
                 session_token: 'JLSGHJHG93H324',
                 created_at: <DateTime: 2021-12-25T00:00:00+00:00>,
                 updated_at: <DateTime: 2021-12-25T00:00:00+00:00>
-        }
-
+        },
         servers: {
             1: {
                 id: 1,
@@ -40,6 +38,15 @@
                 server_name: "All's Well That is Mostly Well",
                 type: 1  /// public server
                 creator_id: 1,
+                created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
+                updated_at: <DateTime: 2021-12-24T00:00:00+00:00>
+            }
+        },
+        categories: {
+            1: {
+                id: 1,
+                name: 'text-channels',
+                server_id: 1,
                 created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
                 updated_at: <DateTime: 2021-12-24T00:00:00+00:00>
             }
