@@ -115,6 +115,22 @@
                  created_at: <DateTime: 2021-12-24T01:00:00+00:00>,
                  updated_at: <DateTime: 2021-12-24T01:00:00+00:00>
             }
+        },
+        reactions: {
+             1: {
+                 id: 1,
+                 message_id: 2,
+                 reactor_id: 6,
+                 created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
+                 updated_at: <DateTime: 2021-12-24T00:00:00+00:00> 
+             }
+        },
+        friendships: {
+            1: {
+                id: 
+                created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
+                updated_at: <DateTime: 2021-12-24T00:00:00+00:00> 
+            }
         }
 }
 ```
