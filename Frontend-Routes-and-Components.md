@@ -14,5 +14,8 @@
         * ```categoryIndexItem```
             * ``` channelIndex ```
                  * ``` channelIndexItem```
+* ```/servers/:serverId/:channelId```
+    * ```channelShowPage```
+    * ```messageForm```
 * ```/servers/new```
     * ```ServerForm```
