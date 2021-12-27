@@ -103,7 +103,18 @@
                  reply: false,
                  replied_id: null,
                  created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
-                 updated_at: <DateTime: 2021-12-24T00:00:00+00:00> 
+                 updated_at: <DateTime: 2021-12-24T00:00:00+00:00>
+            },
+             2: {
+                 id: 2,
+                 channel_id: 1,
+                 author_id: 2,
+                 body: 'nah fam, it be natural',
+                 reply: true,
+                 replied_id: 1,
+                 created_at: <DateTime: 2021-12-24T01:00:00+00:00>,
+                 updated_at: <DateTime: 2021-12-24T01:00:00+00:00>
+            }
         }
 }
 ```
