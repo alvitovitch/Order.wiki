@@ -132,5 +132,16 @@
                 updated_at: <DateTime: 2021-12-24T00:00:00+00:00> 
             }
         }
+    },
+    ui: {
+        loading: false,
+        modal: "signup" // false if no modal is open
+    },
+    session: {
+        current_user: 1
+    },
+    errors: {
+        login: ['invalid email or password']
+    }
 }
 ```
