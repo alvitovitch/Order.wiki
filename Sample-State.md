@@ -58,6 +58,15 @@
                 updated_at: <DateTime: 2021-12-24T00:00:00+00:00>
             }
         },
+        channels: {
+            1: {
+                id: 1,
+                category_id: 1,
+                name: 'general chat:,
+                created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
+                updated_at: <DateTime: 2021-12-24T00:00:00+00:00> 
+            }
+        },
         memberships: {
             1: {
                 id: 1,
@@ -78,12 +87,23 @@
         },
         roles: {
             1: {
-                id: 1,
-                server_id: 1,
-                name: 'member',
-                created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
-                updated_at: <DateTime: 2021-12-24T00:00:00+00:00> 
+                 id: 1,
+                 server_id: 1,
+                 name: 'member',
+                 created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
+                 updated_at: <DateTime: 2021-12-24T00:00:00+00:00> 
             }
+        },
+        messages: {
+             1: {
+                 id: 1,
+                 channel_id: 1,
+                 author_id: 1,
+                 body: 'oh you look amazing today, did you do something with your hair?',
+                 reply: false,
+                 replied_id: null,
+                 created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
+                 updated_at: <DateTime: 2021-12-24T00:00:00+00:00> 
         }
 }
 ```
