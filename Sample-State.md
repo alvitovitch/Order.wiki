@@ -49,6 +49,13 @@
                 server_id: 1,
                 created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
                 updated_at: <DateTime: 2021-12-24T00:00:00+00:00>
+            },
+            2: {
+                id: 2,
+                name: 'voice-channels',
+                server_id: 1,
+                created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
+                updated_at: <DateTime: 2021-12-24T00:00:00+00:00>
             }
         }
 }
