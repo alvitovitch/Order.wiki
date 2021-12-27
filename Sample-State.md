@@ -57,6 +57,33 @@
                 created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
                 updated_at: <DateTime: 2021-12-24T00:00:00+00:00>
             }
+        },
+        memberships: {
+            1: {
+                id: 1,
+                server_id: 1,
+                user_id: 1,
+                role_id: 1,
+                created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
+                updated_at: <DateTime: 2021-12-24T00:00:00+00:00> 
+            },
+            2: {
+                id: 2,
+                server_id: 1,
+                user_id: 2,
+                role_id: 1,
+                created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
+                updated_at: <DateTime: 2021-12-24T00:00:00+00:00> 
+            }
+        },
+        roles: {
+            1: {
+                id: 1,
+                server_id: 1,
+                name: 'member',
+                created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
+                updated_at: <DateTime: 2021-12-24T00:00:00+00:00> 
+            }
         }
 }
 ```
