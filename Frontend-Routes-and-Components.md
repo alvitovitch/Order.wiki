@@ -2,8 +2,8 @@
 * ```/```
     *  ```Splash```
          *```navBar```
-             *```navButtons```
-        *`splashView`
+         *```navButtons```
+         *`splashView`
 * ``` /signup ```
     * ```SessionForm```
 * ``` /login ```
