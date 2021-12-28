@@ -18,6 +18,8 @@
                  * ``` channelIndexItem```
 * ```/servers/:serverId/:channelId```
     * ```channelShowPage```
-    * ```messageForm```
+        * ```messageIndex```
+            * ```messageIndexItem```
+        * ```messageForm```
 * ```/servers/new```
     * ```ServerForm```
