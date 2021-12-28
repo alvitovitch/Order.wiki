@@ -1,9 +1,9 @@
 # Frontend Routes
 * ```/```
     *  ```Splash```
-         *```navBar```
-         *```navButtons```
-         *`splashView`
+         * ```navBar```
+             * ```navButtons```
+         * `splashView`
 * ``` /signup ```
     * ```SessionForm```
 * ``` /login ```
