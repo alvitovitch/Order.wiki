@@ -7,8 +7,6 @@
     * `SessionForm`
 * ` /login `
     * `SessionForm`
-* ` /users/:userId`
-    * `Profile Component`
 * `/servers/:serverId`
     * `sideNavBar`
         * `homeButton`
@@ -33,3 +31,5 @@
         * ```messageForm```
 * ```/servers/new```
     * ```ServerForm```
+
+Access to settings will be via a user modal accessible on every page
