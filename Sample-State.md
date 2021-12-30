@@ -7,6 +7,7 @@
                 email: 'example@test.com',
                 phone_number: 12345678901,
                 username: 'funkyChicken',
+                user_avatar: 'awsstringfromaplic.caihg'
                 tag: '#0001',
                 password_digest: 'SDNUOGSA36482H9W',
                 session_token: 'AF567DSAF867S',
@@ -29,6 +30,7 @@
                 id: 1,
                 server_name: 'funkyChicken + scaredChicken DM',
                 type: 0  /// private message server
+                server_avatar: 'avatarAWShtml.thingy'
                 creator_id: 1,
                 created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
                 updated_at: <DateTime: 2021-12-24T00:00:00+00:00>
@@ -37,6 +39,7 @@
                 id: 2,
                 server_name: "All's Well That is Mostly Well",
                 type: 1  /// public server
+                server_avatar: 'avatarAWShtsfgsgfaml.thingy'
                 creator_id: 1,
                 created_at: <DateTime: 2021-12-24T00:00:00+00:00>,
                 updated_at: <DateTime: 2021-12-24T00:00:00+00:00>
