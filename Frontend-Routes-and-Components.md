@@ -20,7 +20,9 @@
         * `channelShowPage`
         * `messageIndex`
             * `messageIndexItem`
-        * ```messageForm```
+        * `messageForm`
+        * `memberIndex`
+            `memberIndexItem`
    
 * `/servers/:serverId/:channelId`
     * `serverShow`
