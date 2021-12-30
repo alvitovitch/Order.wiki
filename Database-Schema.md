@@ -7,6 +7,7 @@
 | `email` | string | not null, indexed, unique |
 | `phone_number` | string | indexed, unique, limit 11 |
 | `username` | string | not null, indexed, unique, length: {minimum: 2, maximum: 32} |
+| `user_avatar` | string | not null |
 | `tag` | string | not null, limit: 5|
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
@@ -25,6 +26,7 @@
 | `id` | integer | not null, primary key |
 | `server_name` | string | not null |
 | `type` | integer | not null, indexed |
+| `server_avatar` | string | not null |
 | `creator_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
