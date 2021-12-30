@@ -12,12 +12,16 @@
         * `homeButton`
         * `serverIndex`
             * `serverIndexItem`
-    * `serverShow`
-    * `ServerComponent`
-    * `serverCategoryIndex`
+     * `serverNavBar`
         * `categoryIndexItem`
             * `channelIndex `
                  * `channelIndexItem`
+    * `ServerComponent`
+        * `channelShowPage`
+        * `messageIndex`
+            * `messageIndexItem`
+        * ```messageForm```
+   
 * `/servers/:serverId/:channelId`
     * `serverShow`
         * `ServerComponent`
