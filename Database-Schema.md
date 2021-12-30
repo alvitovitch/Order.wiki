@@ -6,7 +6,7 @@
 | `id` | integer | not null, primary key |
 | `email` | string | not null, indexed, unique |
 | `phone_number` | string | indexed, unique, limit 11 |
-| `username` | string | not null, indexed, unique, length: {minimum: 2, maximum: 32} |
+| `username` | string | not null, length: {minimum: 2, maximum: 32} |
 | `user_avatar` | string | not null |
 | `tag` | string | not null, limit: 5|
 | `password_digest` | string | not null |
@@ -15,7 +15,7 @@
 | `updated_at` | datetime | not null |
 
 * index on `email, unique: true`
-* index on `username, unique: true`
+* index on `[username, tag] unique: true`
 * index on `session_token, unique: true`
 
 
