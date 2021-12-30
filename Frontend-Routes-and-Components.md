@@ -22,7 +22,7 @@
             * `messageIndexItem`
         * `messageForm`
         * `memberIndex`
-            `memberIndexItem`
+            * `memberIndexItem`
    
 * `/servers/:serverId/:channelId`
     * `serverShow`
