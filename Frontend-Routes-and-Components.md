@@ -36,4 +36,5 @@
 * ```/servers/new```
     * ```ServerForm```
 
-Access to settings will be via a user modal accessible on every page
+- Access to settings will be via a user modal accessible on every page
+- Each Server Show page is the same as the Server's first channel show page
