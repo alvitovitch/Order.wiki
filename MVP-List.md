@@ -23,24 +23,26 @@ Order is a clone of Discord - a free chat app used by people to make and join se
 * users will be able to invite others to join their servers
 * the creator/admin of the server will be able to delete the server
 * the creator/admin of the server will be able to ban users from the server
-* the creator/admin will be able to assign roles to server members
-* the creator/admin will be able to assign nicknames to server members (members can give themselves nicknames in the server)
+* BONUS: the creator/admin will be able to assign roles to server members
+* BONUS: the creator/admin will be able to assign nicknames to server members (members can give themselves nicknames in the server)
 
 ## 4) Channels within servers [2 Days]
 * Server creators/admins will be able to make chat channels within a server
 * Server creators/admins will be able to delete chat channels within a server
-* Servers creators/admins can limit who sees what channels based off of membership/roles
 * Server state will be saved between sessions
+* BONUS: Servers creators/admins can limit who sees what channels based off of membership/roles
+
 
 
 ## 5) Live Chat [2 Days]
 * members will be able to send messages in server channels
 * server channels will update live when new messages are added
-* messages will be either text, emoji, or image
-* members will be able to react to messages using emojis
-* members will be able to reply to a message and have that message embedded in their reply
+* messages will be text
+    * BONUS: emoji, or image
 * messages will have the time sent included
-* messages will be editable by the member who created it and the edit history can be made visible
+* BONUS: members will be able to react to messages using emojis
+* BONUS: members will be able to reply to a message and have that message embedded in their reply
+* BONUS: messages will be editable by the member who created it and the edit history can be made visible
 
 ## 6) Direct Messaging via private servers/user interactions [2 days]
 * members will be able to directly message other members
